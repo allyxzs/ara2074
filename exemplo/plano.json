@@ -1,0 +1,68 @@
+{
+ "reference_date": "2026-12-18",
+ "sensors": [
+  {
+   "name": "Presence radar",
+   "room": "Living",
+   "kind": "presence",
+   "consent": "granted",
+   "retention_days": 7,
+   "local_only": true,
+   "purpose": "lights"
+  },
+  {
+   "name": "Air quality",
+   "room": "Living",
+   "kind": "air",
+   "consent": "granted",
+   "retention_days": 30,
+   "local_only": true,
+   "purpose": "ventilation"
+  },
+  {
+   "name": "Kitchen camera",
+   "room": "Kitchen",
+   "kind": "camera",
+   "consent": "pending",
+   "retention_days": 90,
+   "local_only": false,
+   "purpose": "cooking help"
+  },
+  {
+   "name": "Mic array",
+   "room": "Bedroom",
+   "kind": "microphone",
+   "consent": "refused",
+   "retention_days": 365,
+   "local_only": false,
+   "purpose": "voice"
+  },
+  {
+   "name": "Temp + humidity",
+   "room": "Bedroom",
+   "kind": "temperature",
+   "consent": "granted",
+   "retention_days": 14,
+   "local_only": true,
+   "purpose": "climate"
+  },
+  {
+   "name": "Light sensor",
+   "room": "Hall",
+   "kind": "light",
+   "consent": "granted",
+   "retention_days": 3,
+   "local_only": true,
+   "purpose": "night path"
+  },
+  {
+   "name": "Noise meter",
+   "room": "Hall",
+   "kind": "noise",
+   "consent": "pending",
+   "retention_days": 60,
+   "local_only": true,
+   "purpose": "quiet hours"
+  }
+ ]
+}
